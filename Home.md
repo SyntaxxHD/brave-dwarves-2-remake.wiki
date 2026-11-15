@@ -8,7 +8,6 @@ The aim is to keep the game recognisable down to its smaller details. The artwor
 
 - [Playing the game](Playing-the-game) covers the two heroes, controls, keys, shops and secrets.
 - [Running and building](Running-and-building) explains local setup, saves and production builds.
-- [Releasing](Releasing) covers GitHub Pages, version tags and the publication checks.
 - [The original engine](The-original-engine) looks at what the old executable tells us about its technology.
 - [The browser remake](The-browser-remake) explains how the new version works.
 - [Reverse engineering](Reverse-engineering) follows the process from an executable to readable behaviour.

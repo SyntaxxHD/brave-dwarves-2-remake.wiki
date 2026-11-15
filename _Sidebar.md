@@ -13,5 +13,4 @@ Development
 - [Asset conversion](Asset-conversion)
 - [Development history](Development-history)
 - [Challenges and accuracy](Challenges-and-accuracy)
-- [Releasing](Releasing)
 - [Credits](Credits)

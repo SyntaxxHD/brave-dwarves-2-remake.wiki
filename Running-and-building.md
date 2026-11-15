@@ -22,8 +22,6 @@ npm run preview
 
 The build runs TypeScript checks and writes the site to `dist`. Preview serves that build locally. A deployed copy needs everything in `dist`, including the asset directory. Opening `index.html` directly from the filesystem is not a substitute for serving the site.
 
-GitHub Pages deployment is handled by the tagged-release workflow described in [Releasing](Releasing). Normal local builds show the package version with a `-dev` suffix. Published builds take their version from the release tag.
-
 `npm run typecheck` checks TypeScript without building. `npm run format` applies the repository's Prettier formatting.
 
 ## Assets and saved games
